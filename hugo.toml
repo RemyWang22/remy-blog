@@ -8,3 +8,7 @@ theme = "PaperMod"
     author = "Remy"
     defaultTheme = "auto"
 disableSpecial1stPost = true
+
+[params.label]
+    icon = "images/teacup-cat.png"
+    iconHeight = 28

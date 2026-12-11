@@ -1,6 +1,7 @@
 {{ define "main" }}
 <div class="journal-home">
   <header class="journal-identity">
+    <img class="journal-logo" src="{{ site.Params.label.icon | relURL }}" alt="" width="64" height="64">
     <h1>{{ site.Title }}</h1>
     <p>写一点日常、旅行和书影，也放一些照片。</p>
     <a class="journal-rss" href="{{ with .OutputFormats.Get "rss" }}{{ .RelPermalink }}{{ end }}">RSS 订阅 <span aria-hidden="true">↗</span></a>

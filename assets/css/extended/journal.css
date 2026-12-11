@@ -52,6 +52,8 @@ body { font-family: var(--journal-ui); }
 .header { max-width: calc(var(--nav-width) + 2 * var(--gap)); margin-inline: auto; }
 .nav { min-height: 64px; align-items: center; }
 .logo > a { font-family: var(--journal-serif); font-weight: 400; font-size: 19px; text-decoration: none; }
+.logo > a img, .journal-logo { image-rendering: pixelated; }
+.journal-logo { display: block; width: 64px; height: 64px; margin: 0 0 16px; }
 body:has(.journal-home) .nav { justify-content: flex-end; }
 body:has(.journal-home) .logo > a { display: none; }
 .nav a:hover, .post-content a:not(.anchor):hover, .journal-rss:hover, .journal-entry a:hover { color: var(--journal-accent); }
