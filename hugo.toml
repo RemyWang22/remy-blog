@@ -12,3 +12,8 @@ disableSpecial1stPost = true
 [params.label]
     icon = "images/teacup-cat.png"
     iconHeight = 28
+
+[params.assets]
+    favicon = "images/teacup-cat-tab-32.png"
+    favicon16x16 = "images/teacup-cat-tab-16.png"
+    favicon32x32 = "images/teacup-cat-tab-32.png"
