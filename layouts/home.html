@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="journal-home">
+  <header class="journal-identity">
+    <h1>{{ site.Title }}</h1>
+    <p>写一点日常、旅行和书影，也放一些照片。</p>
+    <a class="journal-rss" href="{{ with .OutputFormats.Get "rss" }}{{ .RelPermalink }}{{ end }}">RSS 订阅 <span aria-hidden="true">↗</span></a>
+  </header>
+  <section class="journal-writing" aria-labelledby="journal-heading">
+    <h2 id="journal-heading">文章</h2>
+    <ol class="journal-entries">
+      {{ range where site.RegularPages "Section" "posts" }}
+      <li>
+        <article class="journal-entry">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+          <h3><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>
+          {{ $summary := .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+          {{ if findRE `[\p{L}]` $summary }}<p>{{ truncate 76 $summary }}</p>{{ end }}
+        </article>
+      </li>
+      {{ end }}
+    </ol>
+  </section>
+</div>
+{{ end }}

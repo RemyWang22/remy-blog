@@ -1,9 +1,10 @@
 baseURL = "https://remywang22.github.io/"
 relativeURLs = true
 languageCode = "zh-cn"
-title = "Remy's Blog"
+title = "Neng’s Blog"
 theme = "PaperMod"
 
 [params]
     author = "Remy"
     defaultTheme = "auto"
+disableSpecial1stPost = true
